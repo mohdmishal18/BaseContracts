@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "message",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "newMessage",
+						"type": "string"
+					}
+				],
+				"name": "updateMessage",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/_BaseContract.sol": "BasedInitiate"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/_BaseContract.sol": {
+			"keccak256": "0xa80be0938b034e83ce4707b3dce7421ccccccf56dfb37d79f6621a6b12a9e518",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://c14eaa12305d0ac7467ea0880ea925ca913acbd4d013073eb08b44d23e403a7a",
+				"dweb:/ipfs/QmSQK4Lgd1T8ySVSxoDaTjZ8ezTaNYCGi1KjwR8XaRyppp"
+			]
+		}
+	},
+	"version": 1
+}
